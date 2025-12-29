@@ -1,0 +1,3 @@
+Final Project for Game Design and Development course. For this project, we were tasked with developing our own game, from ideation to the final product. We were strictly forbidden from copying existing games and would lose points for any instance of AI use. The main objective of this project was to showcase what we had learned over the semester and build a minimal viable product (MVP) of a game idea that we may want to work on further after the class ended. 
+
+BreakBreak is a 3D isometric platformer where the player must traverse the map {WASD} and dash {left shift} into enemies. But if the enemies touch the player while they are not dashing, the player dies and the level restarts.
